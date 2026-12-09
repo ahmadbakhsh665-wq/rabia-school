@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rabia Memorial Public High School | Official Portal & Academics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #090d16;
+      --bg-surface: #111827;
+      --glass: rgba(255, 255, 255, 0.05);
+      --glass-border: rgba(255, 255, 255, 0.12);
+      --gold: #e5b869;
+      --gold-soft: rgba(229, 184, 105, 0.16);
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --emerald: #10b981;
+      --rose: #f43f5e;
+      --sky: #38bdf8;
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background:
+        radial-gradient(circle at 12% 15%, rgba(229, 184, 105, 0.14), transparent 36%),
+        radial-gradient(circle at 88% 18%, rgba(56, 189, 248, 0.12), transparent 38%),
+        radial-gradient(circle at 50% 85%, rgba(16, 185, 129, 0.08), transparent 45%),
+        var(--bg-dark);
+      color: var(--text-main);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .brand-serif {
+      font-family: 'Cormorant Garamond', serif;
+      letter-spacing: 0.3px;
+    }
+
+    .container {
+      width: min(1160px, 92%);
+      margin: 0 auto;
+    }
+
+    /* Top Notice Bar */
+    .top-ticker {
+      background: rgba(229, 184, 105, 0.14);
+      border-bottom: 1px solid rgba(229, 184, 105, 0.25);
+      color: var(--gold);
+      font-size: 0.8rem;
+      padding: 8px 16px;
+      text-align: center;
+      font-weight: 500;
+    }
+
+    /* Navbar */
+    header {
+      position: sticky;
+      top: 12px;
+      z-index: 100;
+      margin-top: 12px;
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 13px 20px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.78);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--shadow);
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      color: var(--text-main);
+    }
+
+    .brand-badge {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, var(--gold), #b8842e);
+      color: #090d16;
+      font-weight: 700;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-size: 1.12rem;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+
+    .brand-sub {
+      font-size: 0.7rem;
+      color: var(--gold);
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 500;
+      transition: color 0.25s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #f0c97e, var(--gold));
+      color: #090d16;
+      box-shadow: 0 10px 25px rgba(229, 184, 105, 0.26);
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px rgba(229, 184, 105, 0.36);
+    }
+
+    .btn-emerald {
+      background: var(--emerald);
+      color: #ffffff;
+      box-shadow: 0 10px 25px rgba(16, 185, 129, 0.26);
+    }
+
+    .btn-emerald:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-glass {
+      background: var(--glass);
+      color: var(--text-main);
+      border: 1px solid var(--glass-border);
+      backdrop-filter: blur(12px);
+    }
+
+    .btn-glass:hover {
+      border-color: rgba(229, 184, 105, 0.5);
+      transform: translateY(-2px);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 48px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.95fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      border: 1px solid rgba(229, 184, 105, 0.35);
+      color: var(--gold);
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.5rem, 4.8vw, 4.1rem);
+      line-height: 1.06;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      font-size: 1rem;
+      max-width: 58ch;
+      margin-bottom: 24px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 30px;
+    }
+
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .stat-card {
+      padding: 14px;
+      border-radius: var(--radius-md);
+      background: var(--glass);
+      border: 1px solid var(--glass-border);
+      backdrop-filter: blur(14px);
+    }
+
+    .stat-num {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--gold);
+    }
+
+    .stat-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    /* Hero Spotlight Card */
+    .spotlight-card {
+      padding: 26px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(160deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+      border: 1px solid var(--glass-border);
+      backdrop-filter: blur(20px);
+      box-shadow: var(--shadow);
+    }
+
+    .spotlight-tag {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      color: var(--gold);
+      margin-bottom: 8px;
+      display: block;
+      font-weight: 600;
+    }
+
+    .spotlight-card h2 {
+      font-size: 1.9rem;
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+
+    .spotlight-list {
+      list-style: none;
+      margin: 16px 0 22px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .spotlight-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text-main);
+      font-size: 0.9rem;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gold);
+      flex-shrink: 0;
+    }
+
+    /* Sections */
+    section {
+      padding: 58px 0;
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 40px;
+    }
+
+    .section-head span {
+      color: var(--gold);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 1.6px;
+      font-weight: 600;
+    }
+
+    .section-head h2 {
+      font-size: clamp(2rem, 3.8vw, 2.9rem);
+      margin: 6px 0 10px;
+    }
+
+    .section-head p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .glass-card {
+      padding: 24px;
+      border-radius: var(--radius-lg);
+      background: var(--glass);
+      border: 1px solid var(--glass-border);
+      backdrop-filter: blur(16px);
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .glass-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(229, 184, 105, 0.4);
+    }
+
+    .icon-box {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      background: var(--gold-soft);
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .glass-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 8px;
+    }
+
+    .glass-card p {
+      color: var(--text-muted);
+      font-size: 0.91rem;
+    }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--glass-border);
+      background: var(--glass);
+      backdrop-filter: blur(16px);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      padding: 15px 18px;
+      border-bottom: 1px solid var(--glass-border);
+    }
+
+    th {
+      color: var(--gold);
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.03);
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Forms & Inputs */
+    .form-grid {
+      display: grid;
+      gap: 13px;
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--glass-border);
+      background: rgba(9, 13, 22, 0.78);
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.91rem;
+      outline: none;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--gold);
+    }
+
+    /* Result Box */
+    .result-display {
+      margin-top: 20px;
+      padding: 22px;
+      border-radius: var(--radius-md);
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(229, 184, 105, 0.35);
+      display: none;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+
+    .badge-imp {
+      background: rgba(244, 63, 94, 0.18);
+      color: #fda4af;
+      border: 1px solid rgba(244, 63, 94, 0.35);
+    }
+
+    .badge-gen {
+      background: rgba(56, 189, 248, 0.16);
+      color: #7dd3fc;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+    }
+
+    .badge-ok {
+      background: rgba(16, 185, 129, 0.16);
+      color: #6ee7b7;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+    }
+
+    /* Notice Items */
+    .notice-item {
+      padding: 18px 20px;
+      border-radius: var(--radius-md);
+      background: var(--glass);
+      border: 1px solid var(--glass-border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .notice-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    /* Admin Panel Lock */
+    .admin-panel-body {
+      display: none;
+      margin-top: 20px;
+      padding-top: 20px;
+      border-top: 1px solid var(--glass-border);
+    }
+
+    .preview-box {
+      padding: 16px;
+      border-radius: 12px;
+      background: rgba(9, 13, 22, 0.85);
+      border: 1px dashed rgba(229, 184, 105, 0.45);
+      font-size: 0.88rem;
+      color: var(--text-main);
+      white-space: pre-line;
+      margin-top: 14px;
+    }
+
+    /* Admissions Box */
+    .inquiry-box {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 28px;
+      padding: 32px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.02));
+      border: 1px solid var(--glass-border);
+      backdrop-filter: blur(18px);
+      box-shadow: var(--shadow);
+    }
+
+    /* Footer */
+    footer {
+      padding: 36px 0 56px;
+      border-top: 1px solid var(--glass-border);
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    /* Floating WhatsApp */
+    .wa-float {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 120;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 18px;
+      border-radius: 999px;
+      background: var(--emerald);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      box-shadow: 0 14px 32px rgba(16, 185, 129, 0.35);
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid, .grid-3, .grid-2, .inquiry-box {
+        grid-template-columns: 1fr;
+      }
+      .nav-links {
+        display: none;
+      }
+      .form-row-2 {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-ticker">
+    Admissions Open (2026–27) • Online Results &amp; Test Portal Active • Official School Contact: 0329-4435249
+  </div>
+
+  <header>
+    <div class="container">
+      <nav class="nav-bar">
+        <a href="#" class="brand">
+          <div class="brand-badge">RM</div>
+          <div>
+            <div class="brand-title brand-serif">Rabia Memorial</div>
+            <div class="brand-sub">Public High School</div>
+          </div>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#results">Results &amp; Tests</a></li>
+          <li><a href="#notices">Notices &amp; PTM</a></li>
+          <li><a href="#fees">Fee Schedule</a></li>
+          <li><a href="#staff-portal">Parent Alerts</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+        </ul>
+        <a href="#results" class="btn btn-gold">Check Result</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill">Official Digital School Portal • Session 2026–27</div>
+          <h1>Shaping <span>Character</span>, Discipline &amp; Academic Excellence</h1>
+          <p>
+            Rabia Memorial Public High School connects parents, students, and faculty through transparent
+            online results, weekly test records, manners &amp; attendance tracking, and instant WhatsApp alerts.
+          </p>
+          <div class="hero-actions">
+            <a href="#results" class="btn btn-gold">Online Result &amp; Test Marks</a>
+            <a href="#fees" class="btn btn-glass">View Fee Schedule</a>
+          </div>
+          <div class="stats-row">
+            <div class="stat-card">
+              <div class="stat-num">Play–10th</div>
+              <div class="stat-label">Complete School Wing</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">Live</div>
+              <div class="stat-label">Test, Result &amp; Manners Portal</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">Instant</div>
+              <div class="stat-label">WhatsApp Parent Updates</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="spotlight-card">
+          <span class="spotlight-tag">Parent &amp; Student Services</span>
+          <h2>Everything Connected in One Portal</h2>
+          <p style="color: var(--text-muted); font-size: 0.92rem;">
+            Real-time academic transparency from daily attendance and manners to monthly tests and final board results.
+          </p>
+          <ul class="spotlight-list">
+            <li><span class="dot"></span> Online Result Card &amp; Weekly Test Marks Lookup</li>
+            <li><span class="dot"></span> Instant WhatsApp Alerts for Absence (Chutti), PTM &amp; Results</li>
+            <li><span class="dot"></span> Student Manners, Behaviour &amp; Co-Curricular Evaluation</li>
+            <li><span class="dot"></span> Transparent Monthly &amp; Annual Fee Schedule</li>
+          </ul>
+          <a href="https://wa.me/923294435249?text=Assalam-o-Alaikum%2C%20I%20would%20like%20information%20from%20Rabia%20Memorial%20Public%20High%20School." target="_blank" rel="noopener" class="btn btn-emerald" style="width: 100%;">
+            WhatsApp School Office (0329-4435249)
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Online Student Result, Test Marks, Attendance & Manners Portal -->
+    <section id="results">
+      <div class="container">
+        <div class="section-head">
+          <span>Student Academic Portal</span>
+          <h2>Online Result, Test Marks &amp; Manners Report</h2>
+          <p>Enter Student Roll Number to view Term Result, Weekly Test Marks, Attendance (Chutti), and Character/Manners Report. (Sample Roll Nos: <strong>101</strong>, <strong>102</strong>, <strong>103</strong>)</p>
+        </div>
+
+        <div class="glass-card" style="max-width: 820px; margin: 0 auto;">
+          <form id="resultLookupForm" class="form-row-2" style="grid-template-columns: 1.5fr 1fr auto;">
+            <input type="text" id="rollInput" placeholder="Enter Roll Number (e.g. 101, 102, 103)" required />
+            <select id="examType">
+              <option value="Term Result">Annual / Term Result</option>
+              <option value="Monthly Test">Monthly / Weekly Test</option>
+            </select>
+            <button type="submit" class="btn btn-gold">View Report</button>
+          </form>
+
+          <div id="resultOutput" class="result-display"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Notices, Holidays (Chutti), PTM & Important/General Updates -->
+    <section id="notices">
+      <div class="container">
+        <div class="section-head">
+          <span>Campus Bulletin</span>
+          <h2>Important &amp; General School Updates</h2>
+          <p>Stay informed about Parent-Teacher Meetings (PTM), holidays, exam dates, and daily campus notices.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="notice-item">
+            <div class="notice-top">
+              <span class="badge badge-imp">Important • PTM Alert</span>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Every Last Saturday of Month</span>
+            </div>
+            <h3 style="font-size: 1.4rem;">Parent-Teacher Meeting (PTM) &amp; Manners Review</h3>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">
+              Parents are requested to attend PTM from 9:00 AM to 12:30 PM to discuss test performance, attendance, and student conduct.
+            </p>
+          </div>
+
+          <div class="notice-item">
+            <div class="notice-top">
+              <span class="badge badge-imp">Important • Exam &amp; Result</span>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Session 2026–27</span>
+            </div>
+            <h3 style="font-size: 1.4rem;">Monthly Test Series &amp; Online Result Publication</h3>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">
+              All weekly and monthly test marks are uploaded online and sent directly to parents via WhatsApp on result day.
+            </p>
+          </div>
+
+          <div class="notice-item">
+            <div class="notice-top">
+              <span class="badge badge-gen">General • Attendance &amp; Chutti Policy</span>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Daily Timing: 8:00 AM – 1:30 PM</span>
+            </div>
+            <h3 style="font-size: 1.4rem;">Leave (Chutti) &amp; Late Arrival Notification</h3>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">
+              Parents must inform the school office via WhatsApp before 8:30 AM in case of leave. Uninformed absence triggers an instant parent alert.
+            </p>
+          </div>
+
+          <div class="notice-item">
+            <div class="notice-top">
+              <span class="badge badge-gen">General • Uniform &amp; Discipline</span>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Campus Guideline</span>
+            </div>
+            <h3 style="font-size: 1.4rem;">Morning Assembly, Cleanliness &amp; Moral Tarbiyah</h3>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">
+              Daily moral education, neat uniform inspection, and respectful classroom manners are graded alongside academic subjects.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Complete Fee Schedule -->
+    <section id="fees">
+      <div class="container">
+        <div class="section-head">
+          <span>Transparent Structure</span>
+          <h2>Complete School Fee Schedule (2026–27)</h2>
+          <p>Clear class-wise tuition and academic charges with sibling concessions and merit scholarships available.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Class / Wing</th>
+                <th>Admission Fee (One-Time)</th>
+                <th>Monthly Tuition Fee</th>
+                <th>Exam &amp; Lab Fund (Per Term)</th>
+                <th>Due Date &amp; Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Playgroup – Prep</strong><br><span style="color: var(--text-muted); font-size: 0.82rem;">Early Montessori Wing</span></td>
+                <td>Rs. 2,000</td>
+                <td><strong>Rs. 1,500</strong> / month</td>
+                <td>Rs. 500</td>
+                <td>By 10th of each month</td>
+              </tr>
+              <tr>
+                <td><strong>Primary (Class 1st – 5th)</strong><br><span style="color: var(--text-muted); font-size: 0.82rem;">Foundation &amp; Activity Track</span></td>
+                <td>Rs. 2,500</td>
+                <td><strong>Rs. 1,800</strong> / month</td>
+                <td>Rs. 600</td>
+                <td>By 10th of each month</td>
+              </tr>
+              <tr>
+                <td><strong>Middle (Class 6th – 8th)</strong><br><span style="color: var(--text-muted); font-size: 0.82rem;">Science, Math &amp; IT Focus</span></td>
+                <td>Rs. 3,000</td>
+                <td><strong>Rs. 2,200</strong> / month</td>
+                <td>Rs. 800</td>
+                <td>By 10th of each month</td>
+              </tr>
+              <tr>
+                <td><strong>Matric (9th &amp; 10th)</strong><br><span style="color: var(--text-muted); font-size: 0.82rem;">Science / Computer Board Track</span></td>
+                <td>Rs. 3,500</td>
+                <td><strong>Rs. 2,800</strong> / month</td>
+                <td>Rs. 1,200</td>
+                <td>By 10th of each month</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div style="margin-top: 18px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; color: var(--text-muted); font-size: 0.88rem;">
+          <span>* Sibling Discount &amp; Merit Scholarship available for deserving students.</span>
+          <a href="https://wa.me/923294435249?text=Assalam-o-Alaikum%2C%20I%20want%20to%20confirm%20fee%20challan%20%2F%20scholarship%20details%20for%20Rabia%20Memorial%20Public%20High%20School." target="_blank" rel="noopener" class="btn btn-glass">
+            Confirm Fee / Challan on WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Teacher / Admin Instant WhatsApp Alert Generator -->
+    <section id="staff-portal">
+      <div class="container">
+        <div class="section-head">
+          <span>School Office &amp; Teachers Desk</span>
+          <h2>Instant Parent WhatsApp Alert Sender</h2>
+          <p>Teachers &amp; Admin can immediately notify parents on WhatsApp about Chutti (Absence), Test Marks, Manners, PTM, Result Announcement, or Important/General Notices.</p>
+        </div>
+
+        <div class="glass-card" style="max-width: 860px; margin: 0 auto;">
+          <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between;">
+            <div>
+              <strong style="color: var(--gold);">Staff &amp; Admin Panel</strong>
+              <p style="font-size: 0.85rem; color: var(--text-muted);">Unlock with Staff PIN (Default PIN: <strong>1234</strong>) to send instant parent alerts.</p>
+            </div>
+            <div style="display: flex; gap: 10px;">
+              <input type="password" id="adminPinInput" placeholder="Enter PIN (1234)" style="width: 160px;" />
+              <button type="button" id="unlockAdminBtn" class="btn btn-gold">Unlock Panel</button>
+            </div>
+          </div>
+
+          <div id="adminPanelBody" class="admin-panel-body">
+            <form id="parentAlertForm" class="form-grid">
+              <div class="form-row-2">
+                <input type="text" id="alertStudentName" placeholder="Student Name (e.g. Ali Hassan)" required />
+                <input type="text" id="alertClass" placeholder="Class / Roll No (e.g. 9th - Roll #101)" required />
+              </div>
+
+              <div class="form-row-2">
+                <input type="tel" id="parentWhatsApp" placeholder="Parent WhatsApp (e.g. 03001234567)" required />
+                <select id="alertCategory" required>
+                  <option value="Absence / Chutti Alert">Absence / Chutti Alert (Urgent)</option>
+                  <option value="Test Marks Update">Weekly / Monthly Test Marks</option>
+                  <option value="Result Announcement">Final / Term Result Announcement</option>
+                  <option value="Manners & Behaviour Report">Manners &amp; Discipline Report</option>
+                  <option value="Parent-Teacher Meeting (PTM)">Parent-Teacher Meeting (PTM) Call</option>
+                  <option value="Fee Reminder">Monthly Fee Reminder</option>
+                  <option value="Important Notice">Important School Notice</option>
+                  <option value="General Notice">General / Holiday Notice</option>
+                </select>
+              </div>
+
+              <textarea id="alertDetails" rows="3" placeholder="Enter details (e.g. Absent today without leave / Scored 46/50 in Math Test / PTM tomorrow at 10 AM / Excellent classroom manners)" required></textarea>
+
+              <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+                <button type="button" id="previewAlertBtn" class="btn btn-glass">Preview Message</button>
+                <button type="submit" class="btn btn-emerald">Send Directly to Parent WhatsApp</button>
+              </div>
+            </form>
+
+            <div id="alertPreviewBox" class="preview-box" style="display: none;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Admissions & Direct Inquiry -->
+    <section id="admissions">
+      <div class="container">
+        <div class="inquiry-box">
+          <div>
+            <span class="spotlight-tag">Admissions Desk • 0329-4435249</span>
+            <h2 style="font-size: 2.2rem; line-height: 1.1; margin-bottom: 12px;">
+              Apply for Admission Online
+            </h2>
+            <p style="color: var(--text-muted); margin-bottom: 16px;">
+              Fill out the quick form to send student admission details directly to the school office on WhatsApp.
+            </p>
+            <ul class="spotlight-list" style="margin-top: 10px;">
+              <li><span class="dot"></span> Official Phone &amp; WhatsApp: <strong>0329-4435249</strong></li>
+              <li><span class="dot"></span> Classes: Playgroup, Primary, Middle &amp; Matric</li>
+              <li><span class="dot"></span> Morning &amp; Extra Remedial Coaching Support</li>
+            </ul>
+          </div>
+
+          <form id="admissionForm" class="form-grid">
+            <input type="text" id="studentName" placeholder="Student Full Name" required />
+            <input type="text" id="parentName" placeholder="Parent / Guardian Name" required />
+            <select id="gradeLevel" required>
+              <option value="" disabled selected>Select Class / Grade</option>
+              <option value="Playgroup - Prep">Playgroup – Prep</option>
+              <option value="Primary (1st - 5th)">Primary (1st – 5th)</option>
+              <option value="Middle (6th - 8th)">Middle (6th – 8th)</option>
+              <option value="Matric (9th - 10th)">Matric (9th – 10th)</option>
+            </select>
+            <input type="tel" id="phoneInput" placeholder="Parent Contact Number (e.g. 0300-1234567)" required />
+            <textarea id="notesInput" rows="2" placeholder="Any question or previous school note (optional)"></textarea>
+            <button type="submit" class="btn btn-gold">Send Admission Inquiry on WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong style="color: var(--text-main);">Rabia Memorial Public High School</strong> — Office &amp; WhatsApp: <strong>0329-4435249</strong>
+      </div>
+      <div>© 2026 Rabia Memorial Public High School. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/923294435249?text=Assalam-o-Alaikum%2C%20I%20have%20an%20inquiry%20about%20Rabia%20Memorial%20Public%20High%20School." target="_blank" rel="noopener" class="wa-float">
+    WhatsApp: 0329-4435249
+  </a>
+
+  <script>
+    const SCHOOL_WHATSAPP_NUMBER = "923294435249";
+
+    // Sample Student Database (School admin can update/add students anytime)
+    const STUDENT_RECORDS = {
+      "101": {
+        name: "Muhammad Ahmad",
+        father: "Tariq Mahmood",
+        className: "10th (Science)",
+        attendance: "94% (2 Leaves / Chutti this term)",
+        manners: "Excellent — Respectful, punctual & active in class",
+        termMarks: { English: "88/100", Urdu: "85/100", Math: "94/100", Physics: "90/100", Chemistry: "87/100", Computer: "95/100" },
+        testMarks: { "Weekly Math Test": "48/50", "Physics Quiz": "45/50", "English Essay": "44/50" },
+        total: "539 / 600",
+        grade: "A+ (89.8%)",
+        remarks: "Outstanding board preparation. Keep up the discipline."
+      },
+      "102": {
+        name: "Ayesha Noor",
+        father: "Imran Siddiqui",
+        className: "9th (Computer)",
+        attendance: "97% (1 Approved Leave)",
+        manners: "Exemplary — Neat uniform, polite & helpful",
+        termMarks: { English: "91/100", Urdu: "89/100", Math: "92/100", Physics: "86/100", Chemistry: "88/100", Computer: "96/100" },
+        testMarks: { "Computer Practical": "49/50", "Math Monthly Test": "46/50", "Urdu Test": "45/50" },
+        total: "542 / 600",
+        grade: "A+ (90.3%)",
+        remarks: "Top performer in class. Recommended for merit scholarship."
+      },
+      "103": {
+        name: "Bilal Raza",
+        father: "Muhammad Akram",
+        className: "8th (Middle Wing)",
+        attendance: "88% (4 Leaves / Chutti)",
+        manners: "Good — Needs regular homework submission",
+        termMarks: { English: "76/100", Urdu: "80/100", Math: "74/100", Science: "79/100", Islamiat: "88/100", Computer: "82/100" },
+        testMarks: { "Science Test": "38/50", "Math Test": "36/50", "English Dictation": "41/50" },
+        total: "479 / 600",
+        grade: "A (79.8%)",
+        remarks: "Good potential; parents advised to monitor daily homework & attendance."
+      }
+    };
+
+    // Student Result & Test Lookup
+    document.getElementById("resultLookupForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const roll = document.getElementById("rollInput").value.trim();
+      const type = document.getElementById("examType").value;
+      const box = document.getElementById("resultOutput");
+      const student = STUDENT_RECORDS[roll];
+
+      box.style.display = "block";
+
+      if (!student) {
+        box.innerHTML = `
+          <p style="color: #fda4af; font-weight: 600;">No record found for Roll Number "${roll}".</p>
+          <p style="color: var(--text-muted); font-size: 0.88rem; margin-top: 6px;">
+            Please check your Roll Number or contact the school office on WhatsApp (0329-4435249) for your digital result card.
+          </p>
+        `;
+        return;
+      }
+
+      const marksObj = type === "Term Result" ? student.termMarks : student.testMarks;
+      const rows = Object.entries(marksObj)
+        .map(([subj, score]) => `<tr><td>${subj}</td><td><strong>${score}</strong></td></tr>`)
+        .join("");
+
+      const shareText =
+        `Rabia Memorial Public High School - ${type}%0A` +
+        `Student: ${student.name} (${student.className})%0A` +
+        `Roll No: ${roll}%0A` +
+        `Result: ${student.total} - ${student.grade}%0A` +
+        `Attendance: ${student.attendance}%0A` +
+        `Manners: ${student.manners}`;
+
+      box.innerHTML = `
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; margin-bottom: 14px;">
+          <div>
+            <h3 style="font-size: 1.65rem; color: var(--gold);">${student.name}</h3>
+            <p style="font-size: 0.88rem; color: var(--text-muted);">S/O or D/O ${student.father} • ${student.className} • Roll #${roll}</p>
+          </div>
+          <span class="badge badge-ok">${type}: ${student.grade}</span>
+        </div>
+
+        <div class="table-wrap" style="margin-bottom: 14px;">
+          <table>
+            <thead>
+              <tr><th>Subject / Assessment</th><th>Marks Obtained</th></tr>
+            </thead>
+            <tbody>
+              ${rows}
+              ${type === "Term Result" ? `<tr><td><strong>Grand Total</strong></td><td><strong>${student.total} (${student.grade})</strong></td></tr>` : ""}
+            </tbody>
+          </table>
+        </div>
+
+        <div style="display: grid; gap: 8px; font-size: 0.9rem; margin-bottom: 16px;">
+          <div><strong style="color: var(--gold);">Attendance / Chutti Record:</strong> ${student.attendance}</div>
+          <div><strong style="color: var(--gold);">Manners &amp; Conduct:</strong> ${student.manners}</div>
+          <div><strong style="color: var(--gold);">Teacher Remarks:</strong> ${student.remarks}</div>
+        </div>
+
+        <a href="https://wa.me/923294435249?text=${shareText}" target="_blank" rel="noopener" class="btn btn-emerald">
+          Confirm / Discuss Report on WhatsApp
+        </a>
+      `;
+    });
+
+    // Staff / Admin Unlock
+    document.getElementById("unlockAdminBtn").addEventListener("click", function () {
+      const pin = document.getElementById("adminPinInput").value.trim();
+      if (pin === "1234") {
+        document.getElementById("adminPanelBody").style.display = "block";
+      } else {
+        alert("Incorrect Staff PIN. Demo PIN is 1234.");
+      }
+    });
+
+    function buildParentAlertMessage() {
+      const sName = document.getElementById("alertStudentName").value.trim();
+      const sClass = document.getElementById("alertClass").value.trim();
+      const category = document.getElementById("alertCategory").value;
+      const details = document.getElementById("alertDetails").value.trim();
+
+      return (
+        `*RABIA MEMORIAL PUBLIC HIGH SCHOOL*\n` +
+        `📢 *${category}*\n\n` +
+        `• *Student:* ${sName}\n` +
+        `• *Class / Roll:* ${sClass}\n` +
+        `• *Update:* ${details}\n\n` +
+        `For details, contact School Office: 0329-4435249`
+      );
+    }
+
+    document.getElementById("previewAlertBtn").addEventListener("click", function () {
+      const preview = document.getElementById("alertPreviewBox");
+      preview.style.display = "block";
+      preview.textContent = buildParentAlertMessage();
+    });
+
+    document.getElementById("parentAlertForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      let rawPhone = document.getElementById("parentWhatsApp").value.replace(/\D/g, "");
+      if (rawPhone.startsWith("0")) {
+        rawPhone = "92" + rawPhone.slice(1);
+      }
+      const msg = buildParentAlertMessage();
+      window.open(`https://wa.me/${rawPhone}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+    });
+
+    // Admission Inquiry Form
+    document.getElementById("admissionForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const student = document.getElementById("studentName").value.trim();
+      const parent = document.getElementById("parentName").value.trim();
+      const grade = document.getElementById("gradeLevel").value;
+      const phone = document.getElementById("phoneInput").value.trim();
+      const notes = document.getElementById("notesInput").value.trim();
+
+      const message =
+        `Assalam-o-Alaikum, Admission Inquiry for Rabia Memorial Public High School:\n` +
+        `• Student: ${student}\n` +
+        `• Parent/Guardian: ${parent}\n` +
+        `• Class: ${grade}\n` +
+        `• Phone: ${phone}` +
+        (notes ? `\n• Note: ${notes}` : "");
+
+      const url = `https://wa.me/${SCHOOL_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      window.open(url, "_blank", "noopener");
+    });
+  </script>
+</body>
+</html>
